@@ -67,7 +67,7 @@
 //!     .add_source(r#"include "mlir/IR/OpBase.td""#)?
 //!     .add_include_directory(&format!(
 //!         "{}/include",
-//!         std::env::var("TABLEGEN_210_PREFIX")?
+//!         std::env::var("TABLEGEN_220_PREFIX")?
 //!     ))
 //!     .parse()?;
 //! let i32_def = keeper.def("I32").expect("has I32 def");
@@ -88,7 +88,7 @@
 //!     .add_source_file("mlir/IR/OpBase.td")
 //!     .add_include_directory(&format!(
 //!         "{}/include",
-//!         std::env::var("TABLEGEN_210_PREFIX")?
+//!         std::env::var("TABLEGEN_220_PREFIX")?
 //!     ))
 //!     .parse()?;
 //! let i32_def = keeper.def("I32").expect("has I32 def");
